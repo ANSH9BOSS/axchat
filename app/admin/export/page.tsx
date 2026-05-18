@@ -250,7 +250,7 @@ export default function AdminExportPage() {
       {/* Footer */}
       <div className="text-center pt-4">
         <p className="text-slate-500 text-sm">
-          Founded by <span className="text-blue-400 font-medium">ANSH9BOSS</span>
+          Founded by <span className="text-blue-400 font-medium">Atharv</span>
         </p>
       </div>
     </div>

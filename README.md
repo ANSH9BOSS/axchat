@@ -211,8 +211,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Founder
 
-**ANSH9BOSS** - Creator and Lead Developer
+**Atharv** - Creator and Lead Developer
 
 ---
 
-Built with ❤️ by ANSH9BOSS
+Built with ❤️ by Atharv

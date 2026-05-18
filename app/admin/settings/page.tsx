@@ -106,7 +106,7 @@ export default function AdminSettingsPage() {
           </div>
           <div className="p-4 bg-slate-800/50 rounded-xl">
             <p className="text-sm text-slate-400">Founder</p>
-            <p className="text-lg font-bold text-blue-400 mt-1">ANSH9BOSS</p>
+            <p className="text-lg font-bold text-blue-400 mt-1">Atharv</p>
           </div>
         </div>
       </Card>
@@ -162,7 +162,7 @@ export default function AdminSettingsPage() {
       {/* Footer */}
       <div className="text-center pt-4">
         <p className="text-slate-500 text-sm">
-          Founded by <span className="text-blue-400 font-medium">ANSH9BOSS</span>
+          Founded by <span className="text-blue-400 font-medium">Atharv</span>
         </p>
       </div>
     </div>

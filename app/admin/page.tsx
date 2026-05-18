@@ -205,7 +205,7 @@ export default function AdminDashboard() {
       {/* Footer */}
       <div className="text-center pt-8 border-t border-slate-800">
         <p className="text-slate-500 text-sm">
-          AXChat Admin Panel - Founded by <span className="text-blue-400 font-medium">ANSH9BOSS</span>
+          AXChat Admin Panel - Founded by <span className="text-blue-400 font-medium">Atharv</span>
         </p>
       </div>
     </div>

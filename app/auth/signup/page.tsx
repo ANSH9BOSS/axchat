@@ -287,7 +287,7 @@ export default function SignupPage() {
           {/* Founder Credit */}
           <div className="mt-6 pt-4 border-t border-slate-700/50">
             <p className="text-xs text-slate-500 text-center">
-              Founded by <span className="text-blue-400 font-medium">ANSH9BOSS</span>
+              Founded by <span className="text-blue-400 font-medium">Atharv</span>
             </p>
           </div>
         </div>
