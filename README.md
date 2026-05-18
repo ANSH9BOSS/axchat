@@ -30,10 +30,6 @@ AXChat includes a powerful admin dashboard for complete platform control:
 - **Data Export** - Export all data in CSV or JSON format
 - **Settings & Danger Zone** - Platform configuration and bulk operations
 
-### Admin Access
-Only authorized admin accounts can access the admin panel at `/admin`:
-- `anshkumar19zx@gmail.com` (password: `adminisgreat`)
-- `admin@gmail.com` (password: `adminisgreat`)
 
 Admin users will see an "Admin Panel" button in the sidebar navigation.
 
